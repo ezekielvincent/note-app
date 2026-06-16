@@ -1,0 +1,98 @@
+.home {
+  min-height: 100vh;
+  padding: 30px;
+  background: #f5f7fb;
+}
+
+.hero {
+  margin-bottom: 25px;
+}
+
+.hero h1 {
+  font-size: 3rem;
+  color: #111827;
+}
+
+.hero p {
+  color: #6b7280;
+  margin-top: 10px;
+}
+
+.welcome-card {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+
+  padding: 20px 25px;
+  margin-bottom: 25px;
+
+  background: linear-gradient(
+    135deg,
+    #1a73e8,
+    #4285f4
+  );
+
+  color: white;
+  border-radius: 18px;
+}
+
+.welcome-close {
+  border: none;
+  background: rgba(255,255,255,.2);
+
+  width: 40px;
+  height: 40px;
+
+  border-radius: 50%;
+  color: white;
+  cursor: pointer;
+}
+
+.search-container {
+  margin-bottom: 20px;
+}
+
+.search-input {
+  width: 100%;
+  max-width: 700px;
+
+  padding: 15px 20px;
+
+  border: none;
+  border-radius: 12px;
+
+  font-size: 16px;
+
+  box-shadow: 0 5px 15px rgba(0,0,0,.08);
+}
+
+.search-input:focus {
+  outline: none;
+}
+
+.empty-state {
+  text-align: center;
+  margin-top: 80px;
+  color: #6b7280;
+}
+
+.add-btn {
+  position: fixed;
+
+  bottom: 30px;
+  right: 30px;
+
+  width: 70px;
+  height: 70px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #1a73e8;
+  color: white;
+
+  font-size: 40px;
+  cursor: pointer;
+
+  box-shadow: 0 10px 25px rgba(26,115,232,.3);
+}

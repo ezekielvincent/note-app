@@ -1,0 +1,46 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  background: #f5f7fb;
+  font-family: "Segoe UI", sans-serif;
+}
+
+.container {
+  padding: 30px;
+}
+
+.notes-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 20px;
+}
+
+.add-btn {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+
+  width: 65px;
+  height: 65px;
+
+  border: none;
+  border-radius: 50%;
+
+  background: #1a73e8;
+  color: white;
+
+  font-size: 35px;
+  cursor: pointer;
+
+  box-shadow: 0 5px 20px rgba(26, 115, 232, 0.4);
+
+  transition: 0.3s;
+}
+
+.add-btn:hover {
+  transform: scale(1.1);
+}
